@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+build/
+.env
+.env.local
+*.o

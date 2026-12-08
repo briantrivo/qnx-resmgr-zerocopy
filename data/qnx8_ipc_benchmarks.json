@@ -1,0 +1,143 @@
+{
+  "device": "/dev/zcbus0",
+  "qnx_target": "QNX Neutrino 8.0 (aarch64le / x86_64)",
+  "c11_contract_verified": true,
+  "missing_primitives": [],
+  "sandbox_locked": true,
+  "sandbox_abilities": {
+    "PROCMGR_AID_MEM_LOCK": true,
+    "PROCMGR_AID_PATHSPACE": true,
+    "PROCMGR_AID_SPAWN_SETUID": false,
+    "PROCMGR_AID_FORK": false,
+    "PROCMGR_AID_IO": false,
+    "PROCMGR_AID_REBOOT": false
+  },
+  "ring_smoke": {
+    "enqueued": 16,
+    "dequeued": 16,
+    "crc_failures": 0,
+    "backpressure_drops": 0
+  },
+  "benchmarks": [
+    {
+      "payload_bytes": 64,
+      "label": "64 B",
+      "copy_msgsend": {
+        "p50_us": 4.23,
+        "p95_us": 4.7,
+        "p99_us": 7.49,
+        "copies": 2
+      },
+      "named_shm_mutex": {
+        "p50_us": 8.6,
+        "p95_us": 12.47,
+        "p99_us": 24.06,
+        "copies": 1
+      },
+      "qnxresmgr_zerocopy": {
+        "p50_us": 4.8,
+        "p95_us": 5.52,
+        "p99_us": 6.35,
+        "copies": 0
+      },
+      "p99_reduction_vs_copy_pct": 15.22,
+      "zerocopy_effective_gbps": 0.11
+    },
+    {
+      "payload_bytes": 4096,
+      "label": "4 KB",
+      "copy_msgsend": {
+        "p50_us": 5.92,
+        "p95_us": 6.57,
+        "p99_us": 9.49,
+        "copies": 2
+      },
+      "named_shm_mutex": {
+        "p50_us": 8.86,
+        "p95_us": 12.85,
+        "p99_us": 24.61,
+        "copies": 1
+      },
+      "qnxresmgr_zerocopy": {
+        "p50_us": 7.32,
+        "p95_us": 8.42,
+        "p99_us": 9.48,
+        "copies": 0
+      },
+      "p99_reduction_vs_copy_pct": 0.11,
+      "zerocopy_effective_gbps": 4.48
+    },
+    {
+      "payload_bytes": 65536,
+      "label": "64 KB",
+      "copy_msgsend": {
+        "p50_us": 31.72,
+        "p95_us": 35.21,
+        "p99_us": 39.93,
+        "copies": 2
+      },
+      "named_shm_mutex": {
+        "p50_us": 12.76,
+        "p95_us": 18.5,
+        "p99_us": 32.8,
+        "copies": 1
+      },
+      "qnxresmgr_zerocopy": {
+        "p50_us": 9.0,
+        "p95_us": 10.35,
+        "p99_us": 11.56,
+        "copies": 0
+      },
+      "p99_reduction_vs_copy_pct": 71.05,
+      "zerocopy_effective_gbps": 58.25
+    },
+    {
+      "payload_bytes": 1048576,
+      "label": "1 MB",
+      "copy_msgsend": {
+        "p50_us": 444.52,
+        "p95_us": 493.42,
+        "p99_us": 609.53,
+        "copies": 2
+      },
+      "named_shm_mutex": {
+        "p50_us": 75.16,
+        "p95_us": 108.98,
+        "p99_us": 267.84,
+        "copies": 1
+      },
+      "qnxresmgr_zerocopy": {
+        "p50_us": 10.68,
+        "p95_us": 12.28,
+        "p99_us": 14.64,
+        "copies": 0
+      },
+      "p99_reduction_vs_copy_pct": 97.6,
+      "zerocopy_effective_gbps": 785.45
+    },
+    {
+      "payload_bytes": 4194304,
+      "label": "4 MB",
+      "copy_msgsend": {
+        "p50_us": 1765.48,
+        "p95_us": 1959.68,
+        "p99_us": 2168.27,
+        "copies": 2
+      },
+      "named_shm_mutex": {
+        "p50_us": 274.84,
+        "p95_us": 398.52,
+        "p99_us": 687.16,
+        "copies": 1
+      },
+      "qnxresmgr_zerocopy": {
+        "p50_us": 11.52,
+        "p95_us": 13.25,
+        "p99_us": 15.68,
+        "copies": 0
+      },
+      "p99_reduction_vs_copy_pct": 99.28,
+      "zerocopy_effective_gbps": 2912.71
+    }
+  ]
+}
