@@ -10,6 +10,7 @@ Built for the **QNX Global Hackathon** (`Low-level Software` + `Best Use of QNX-
 
 ## Live Demo & Verification
 - **Interactive QNX 8.0 Systems Console:** https://briantrivo.github.io/qnx-resmgr-zerocopy/
+- **Public 1080p Demo Video (YouTube):** https://youtu.be/ypv76dxYIIM
 - **Automated Test Suite:** `python -m unittest discover -s tests -v` -> **16/16 PASS** (SPSC wrap-around, high-watermark backpressure, CRC32C corruption rejection, rogue-PID `shm_open_handle()` rejection, single-use handle replay prevention, `procmgr_ability` `PROCMGR_AOP_LOCK` immutability, P99 latency reduction `-99.29%` at `4 MB`, and C11 QNX primitive contract audit).
 
 ## Repository Layout

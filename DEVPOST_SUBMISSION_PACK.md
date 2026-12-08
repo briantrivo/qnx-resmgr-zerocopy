@@ -5,6 +5,7 @@
 - **Project Name:** `QNXResMgr-ZeroCopy`
 - **Elevator Pitch (<= 60 chars):** `QNX 8.0 zero-copy resource manager & handle-secured IPC ring`
 - **Live Systems Console:** https://briantrivo.github.io/qnx-resmgr-zerocopy/
+- **Public 1080p Demo Video:** https://youtu.be/ypv76dxYIIM
 - **GitHub Repository:** https://github.com/briantrivo/qnx-resmgr-zerocopy
 - **Built With:** `qnx`, `c`, `c11`, `posix`, `ipc`, `zero-copy`, `rtos`, `python`, `html5`
 - **Media:**
